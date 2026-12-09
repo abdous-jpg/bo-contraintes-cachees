@@ -1,0 +1,5 @@
+strategie,ecart_median,ecart_moyen,echecs_moyens,part_atteinte,evals_mediane
+aleatoire,1.7918,1.9343,10.1,0.0,
+ignorer,1.654,1.821,25.2,0.0,
+penalite,0.7075,1.036,6.5,0.0,
+faisabilite,0.6873,0.6474,15.2,0.2,21.0
